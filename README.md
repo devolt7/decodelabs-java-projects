@@ -50,4 +50,20 @@ You guessed the correct number.
 ```
 
 ---
+
+## Screenshots
+
+### Game Start
+
+![Game Start](screenshots/first%20time.png)
+
+### Gameplay
+
+![Gameplay](screenshots/Screenshot_2026-07-08_17-06-44.png)
+
+### Final Score
+
+![Final Score](screenshots/Screenshot_2026-07-08_17-07-36.png)
+
+---
 Developed by **Devkant Prajapati**
